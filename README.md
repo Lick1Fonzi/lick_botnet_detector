@@ -8,7 +8,7 @@ Trained on [CTU13-Dataset Rbot malware](https://mcfp.felk.cvut.cz/publicDatasets
 Clone repo, create data/ and data/raw folders. Download binetflow in data/  
 ``` curl <link_ctudataset> > rbot.binetflow ``` 
 
-## Run preprocessing on raw binetflow data (bidirectional flaw network data)
+## Run preprocessing on raw binetflow data (bidirectional flow network data)
 ``` python preprocess.py ```
 ## Run botnet detector
 ``` python RF_Adversarial.pyt ```  
