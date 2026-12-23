@@ -2,8 +2,7 @@
 
 Simple RandomForest based Network Intrusion Detection System (NIDS), developed for Sicurezza Informatica Exam at UNIMORE  
 It conatins adversarial attacks with perturbation in feature space, which was the goal of the project  
-Trained on CTU13-Dataset Rbot malware:  
-https://mcfp.felk.cvut.cz/publicDatasets/CTU-Malware-Capture-Botnet-42/detailed-bidirectional-flow-labels/capture20110810.binetflow  
+Trained on [CTU13-Dataset Rbot malware](https://mcfp.felk.cvut.cz/publicDatasets/CTU-Malware-Capture-Botnet-42/detailed-bidirectional-flow-labels/capture20110810.binetflow)  
 
 ## setup
 Clone repo, create data/ and data/raw folders. Download binetflow in data/  
